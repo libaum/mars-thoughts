@@ -18,7 +18,14 @@ flutter analyze
 ./install_debug.sh           # store debug; FLAVOR=personal for the sync build
 ./install_release.sh         # store release
 ./install_personal.sh        # personal release
+# Store screenshots as goldens, offline → ../graphix/apps/thoughts/screenshots/
+flutter test --update-goldens store_screenshots/
 ```
+
+Store screenshots (`store_screenshots/`, not part of `flutter test`): the real
+app with the `ShowcaseDataSource` thoughts, on the phone from
+`../graphix/tools/store_phone.dart`. Then re-render the deck with
+`/usr/bin/python3 ../graphix/tools/make_slides_v2.py ../graphix/apps/thoughts/store.yaml`.
 
 Release, from `android/`: `bundle exec fastlane alpha | production | metadata`
 (`*_upload` variants push an already-built AAB). Needs
