@@ -1,0 +1,12 @@
+Mars è un’app per annotare i pensieri al volo, prima che svaniscano. Aprila: il cursore è già lì, non c’è altro sullo schermo e la tastiera resta nascosta finché non inizi a scrivere. Esci e, quando torni, ritrovi tutto. Niente titoli, cartelle o pulsanti per salvare.
+
+- Si apre su una pagina vuota, pronta quando vuoi
+- Tocca + per mettere da parte un pensiero e iniziarne uno nuovo
+- Scorri verso l’alto per vedere tutto quello che hai scritto, verso il basso per i pensieri fissati e ancora più giù per le Impostazioni
+- Tocca e tieni premuto un pensiero per selezionarlo, poi fissalo, copialo o eliminalo
+- Scorri un pensiero a sinistra per eliminarlo (finisce nel Cestino, ma non viene eliminato definitivamente), a destra per copiarlo, oppure usa la ricerca per ritrovarlo
+- Funziona offline e i tuoi pensieri non lasciano mai il dispositivo
+
+Continuavo a perdere pensieri perché ogni app per prendere appunti voleva un titolo, una cartella o una decisione prima ancora che avessi finito di scrivere. Volevo solo un posto dove scrivere e poi passare ad altro.
+
+Mars — Minimalist And Really Simple. Una serie in continua crescita di piccoli strumenti semplici e discreti, nati da un’idea: risolvere bene un problema senza cercare di attirare la tua attenzione. Niente pubblicità, niente tracciamento, niente per tenerti incollato all’app. Li realizzo da solo, perché credo in strumenti che lavorano per te, non contro di te.

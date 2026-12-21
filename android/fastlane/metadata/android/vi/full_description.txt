@@ -1,0 +1,12 @@
+Mars là ứng dụng ghi chú nhanh, để bạn kịp ghi lại ý nghĩ trước khi quên. Mở ứng dụng là thấy con trỏ ngay; ngoài màn hình không có gì khác, bàn phím chỉ hiện lên khi bạn chạm vào. Rời ứng dụng rồi quay lại, ghi chú vẫn còn đó. Không tiêu đề, không thư mục, không nút lưu.
+
+- Mở ra là có ngay một trang trống để viết
+- Nhấn dấu cộng để lưu một ý nghĩ và bắt đầu ghi ý mới
+- Vuốt lên để xem mọi thứ bạn đã viết, vuốt xuống để xem ghi chú đã ghim, vuốt tiếp xuống để mở Cài đặt
+- Nhấn giữ một ghi chú để chọn, rồi ghim, sao chép hoặc xóa
+- Vuốt ghi chú sang trái để xóa (ghi chú sẽ vào Thùng rác, chưa bị xóa hẳn), sang phải để sao chép; hoặc tìm kiếm để tìm lại ghi chú
+- Dùng được khi ngoại tuyến và riêng tư; ghi chú không rời khỏi thiết bị
+
+Tôi hay quên mất những ý nghĩ vừa nảy ra vì ứng dụng ghi chú nào cũng đòi tôi đặt tiêu đề, chọn thư mục hay đưa ra quyết định gì đó trước cả khi viết xong. Tôi chỉ muốn có một chỗ để viết rồi rời đi.
+
+Mars — Minimalist And Really Simple. Một bộ công cụ nhỏ, ngày càng có thêm ứng dụng, cùng hướng đến một điều: giải quyết tốt một vấn đề mà không giành sự chú ý của bạn. Không quảng cáo, không theo dõi, không có gì được làm ra để níu chân bạn. Tôi làm ứng dụng một mình, vì tin rằng công cụ nên phục vụ bạn chứ không cản đường.

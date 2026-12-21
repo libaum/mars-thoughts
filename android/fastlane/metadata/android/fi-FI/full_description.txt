@@ -1,0 +1,12 @@
+Paikka ajatuksille, ennen kuin ne ehtivät kadota. Avaa sovellus: kohdistin on jo valmiina. Näytöllä ei ole muuta, ja näppäimistö pysyy piilossa, kunnes napautat. Sulje sovellus, niin ajatus on yhä tallessa, kun palaat. Ei otsikoita, kansioita eikä tallennuspainiketta.
+
+- Aukeaa suoraan tyhjälle sivulle, valmiina käyttöön
+- Napauta plusmerkkiä, niin voit jättää ajatuksen talteen ja aloittaa uuden
+- Pyyhkäise ylös nähdäksesi kaiken kirjoittamasi, alas nähdäksesi kiinnitetyt ajatukset ja vielä alemmas päästäksesi Asetuksiin
+- Paina ajatusta pitkään, niin voit kiinnittää, kopioida tai poistaa sen
+- Pyyhkäise ajatusta vasemmalle poistaaksesi sen (se siirtyy roskakoriin eikä poistu pysyvästi) tai oikealle kopioidaksesi sen. Voit myös etsiä ajatuksia
+- Toimii offline-tilassa, ja ajatuksesi pysyvät yksityisinä: ne eivät poistu laitteeltasi
+
+Ajatukseni unohtuivat jatkuvasti, koska jokainen muistiinpanosovellus vaati otsikkoa, kansiota tai päätöstä ennen kuin olin edes saanut kirjoitettua loppuun. Halusin vain paikan, johon kirjoittaa ja josta voi sitten lähteä.
+
+Mars — Minimalist And Really Simple. Pieniä, rauhallisia työkaluja syntyy lisää yhden ajatuksen pohjalta: ratkaise yksi ongelma hyvin äläkä kilpaile käyttäjän huomiosta. Ei mainoksia, ei seurantaa eikä mitään, mikä yrittää koukuttaa. Yhden ihmisen tekemä, omasta vakaumuksesta — työkaluja, jotka ovat sinun puolellasi, eivät sinua vastaan.

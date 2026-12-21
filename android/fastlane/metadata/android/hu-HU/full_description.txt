@@ -1,0 +1,12 @@
+Egy hely, ahová leírhatod a gondolataidat, mielőtt elillannak. Megnyitod az appot, és már ott villog a kurzor. Nincs más a képernyőn, a billentyűzet pedig csak akkor jelenik meg, ha koppintasz. Kilépsz, és amikor visszatérsz, ott találod, amit írtál. Nincs cím, mappa vagy mentés gomb.
+
+- Rögtön egy üres lappal nyílik meg, amikor csak írni támad kedved
+- Koppints a pluszjelre, hogy elments egy gondolatot, és újat kezdhess
+- Húzd felfelé az összes eddigi írásodhoz, lefelé a rögzítettekhez, még lejjebb a Beállításokhoz
+- Tartsd lenyomva a gondolatot a kijelöléséhez, majd rögzítsd, másold vagy töröld
+- Húzd balra a gondolatot a törléshez (a Kukába kerül, nem vész el végleg), jobbra a másoláshoz, vagy keress rá, hogy megtaláld, amit írtál
+- Offline is használhatod, a gondolataid csak az eszközödön maradnak
+
+Folyton elveszítettem a gondolataimat, mert minden jegyzetapp címet, mappát és mindenféle döntést kért, mielőtt befejeztem volna az írást. Csak egy helyet akartam, ahová leírhatom, ami eszembe jut, aztán mehetek tovább.
+
+Mars — Minimalist And Really Simple. Apró, nyugodt eszközökből álló, egyre bővülő család, egyetlen ötlet mentén: oldj meg egy problémát jól, és ne küzdj a figyelmemért. Nincs reklám, követés vagy bármi, ami miatt folyton az appot nyomkodnád. Egy ember készíti, mert hisz ezekben az eszközökben — olyanokban, amelyek neked dolgoznak, nem ellened.

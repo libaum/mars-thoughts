@@ -1,0 +1,12 @@
+Mars es una app para anotar ideas y pensamientos antes de que se te olviden. La abres y el cursor ya está ahí: no hay nada más en pantalla y el teclado no aparece hasta que tocas la pantalla. Cierras la app y, al volver, tu nota sigue ahí. Sin títulos, carpetas ni botón para guardar.
+
+- Se abre directamente en una página en blanco, lista para que escribas cuando quieras
+- Toca el botón + para guardar una idea y empezar otra
+- Desliza hacia arriba para ver todo lo que has escrito, hacia abajo para ver lo que has fijado y más abajo para ir a Ajustes
+- Mantén pulsado un pensamiento para seleccionarlo y fijarlo, copiarlo o eliminarlo
+- Desliza un pensamiento hacia la izquierda para eliminarlo (va a la papelera, no se borra definitivamente), hacia la derecha para copiarlo o usa la búsqueda para encontrar lo que buscas
+- Funciona sin conexión y es privada: tus pensamientos no salen de tu dispositivo
+
+Perdía ideas porque todas las apps de notas me pedían un título, una carpeta o que tomara una decisión antes de terminar de escribir. Solo quería un lugar donde escribir y seguir con mi día.
+
+Mars — Minimalist And Really Simple. Una familia cada vez mayor de herramientas pequeñas y sencillas, todas con la misma idea: resolver bien un problema sin competir por tu atención. Sin anuncios ni seguimiento, ni nada pensado para engancharte. La hago yo porque creo en crear herramientas que te ayuden, no que te compliquen la vida.

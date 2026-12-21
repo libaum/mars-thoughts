@@ -1,0 +1,12 @@
+Mars is een notitie-app om snel gedachten op te schrijven. Je opent de app en de cursor staat al klaar. Verder is het scherm leeg; het toetsenbord verschijnt pas als je het scherm aanraakt. Je sluit de app en je gedachte staat er nog als je terugkomt. Geen titels, geen mappen, geen knop om op te slaan.
+
+- Je komt meteen op een lege pagina, klaar wanneer jij dat bent
+- Tik op het plusje om een gedachte te bewaren en aan een nieuwe te beginnen
+- Veeg omhoog om alles te zien wat je hebt geschreven, omlaag voor vastgezette gedachten en verder omlaag voor Instellingen
+- Houd een gedachte ingedrukt om die te selecteren en vast te zetten, te kopiëren of te verwijderen
+- Veeg een gedachte naar links om die te verwijderen (de gedachte gaat naar de prullenbak en is niet definitief weg), naar rechts om die te kopiëren. Of gebruik de zoekfunctie om iets terug te vinden
+- Offline en privé: je gedachten verlaten je apparaat nooit
+
+Ik raakte steeds gedachten kwijt: in elke notitie-app moest ik eerst een titel invullen, een map kiezen of ergens over beslissen, voordat ik klaar was met typen. Ik wilde gewoon ergens kunnen schrijven en de app daarna weer sluiten.
+
+Mars — Minimalist And Really Simple. Een groeiende reeks kleine, rustige apps met één uitgangspunt: één probleem goed oplossen en je aandacht met rust laten. Geen advertenties, geen tracking en niets dat bedoeld is om je te laten blijven hangen. Gemaakt door één ontwikkelaar, vanuit de overtuiging: apps moeten voor je werken, niet tegen je.

@@ -1,0 +1,12 @@
+Mars er en notatapp for å skrive ned tanker før de forsvinner. Åpne appen, så står markøren klar. Ellers er skjermen tom, og tastaturet vises først når du trykker. Gå ut av appen, så ligger teksten der når du kommer tilbake. Ingen titler, mapper eller lagreknapp.
+
+- Åpnes rett på en tom side, klar når du vil skrive
+- Trykk på plusstegnet for å legge til en tanke og begynne på en ny
+- Sveip opp for alt du har skrevet, ned for festede tanker og videre ned til Innstillinger
+- Trykk og hold på en tanke for å velge den. Deretter kan du feste, kopiere eller slette den
+- Sveip en tanke mot venstre for å slette den (den havner i papirkurven, men blir ikke slettet for godt), mot høyre for å kopiere den, eller søk etter det du har skrevet
+- Fungerer uten nett, og tankene dine blir på enheten
+
+Jeg mistet stadig tanker fordi hver eneste notatapp krevde at jeg valgte en tittel og en mappe og tok stilling til ting før jeg var ferdig med å skrive. Jeg ville bare ha et sted å skrive og så gå videre.
+
+Mars — Minimalist And Really Simple. En stadig større samling små, rolige verktøy bygget rundt én idé: å løse ett problem godt uten å kreve oppmerksomheten din. Ingen annonser, ingen sporing og ingenting som er laget for å få deg til å bli værende. Laget av én person, fordi jeg tror på verktøy som hjelper deg og ikke står i veien.

@@ -1,0 +1,12 @@
+Mars est une application de notes pour poser ses pensées avant qu’elles ne s’envolent. Ouvrez l’application : le curseur est déjà là. Rien d’autre à l’écran, et le clavier reste masqué jusqu’à ce que vous touchiez l’écran. Vous quittez l’application, et tout est encore là à votre retour. Pas de titres, pas de dossiers, pas de bouton Enregistrer.
+
+- S’ouvre directement sur une page vierge, prête à accueillir vos notes
+- Appuyez sur + pour mettre une pensée de côté et en commencer une nouvelle
+- Balayez vers le haut pour retrouver tout ce que vous avez écrit, vers le bas pour les notes épinglées, puis plus bas pour les Paramètres
+- Faites un appui long sur une note pour la sélectionner, puis l’épingler, la copier ou la supprimer
+- Balayez une note vers la gauche pour la supprimer (elle est envoyée dans la corbeille, sans être supprimée définitivement), vers la droite pour la copier, ou recherchez une pensée pour la retrouver
+- L’application fonctionne hors ligne et reste privée : vos pensées ne quittent jamais votre appareil
+
+Je perdais souvent des pensées parce que chaque application de notes imposait un titre, un dossier, une décision, avant même que j’aie fini d’écrire. Je voulais juste un endroit où écrire, puis passer à autre chose.
+
+Mars — Minimalist And Really Simple. Une collection grandissante de petits outils discrets, fondés sur une idée : bien résoudre un problème, sans chercher à capter votre attention. Pas de publicité, pas de suivi, rien pour vous retenir. Créés par une seule personne, par conviction : des outils à votre service, pas l’inverse.

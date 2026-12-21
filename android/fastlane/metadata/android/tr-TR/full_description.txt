@@ -1,0 +1,12 @@
+Düşüncelerinizi kaybolmadan önce not edebileceğiniz bir yer. Uygulamayı açın; imleç hazır, ekranda başka bir şey yok. Siz dokunana kadar klavye açılmaz. Çıkın; geri döndüğünüzde yazdıklarınız hâlâ oradadır. Başlık yok, klasör yok, kaydet düğmesi yok.
+
+- Hazır olduğunuzda yazabilmeniz için boş bir sayfada açılır
+- Bir düşünceyi kaydedip yenisine başlamak için artı simgesine dokunun
+- Yazdıklarınızın tümünü görmek için yukarı, sabitlenmiş düşünceleri görmek için aşağı, Ayarlar’a gitmek için biraz daha aşağı kaydırın
+- Bir düşünceyi seçmek için basılı tutun; ardından sabitleyin, kopyalayın veya silin
+- Bir düşünceyi silmek için sola, kopyalamak için sağa kaydırın; aradığınızı bulmak için aramayı kullanın. Sildiğiniz düşünce çöp kutusuna gider, kalıcı olarak silinmez
+- Çevrimdışı çalışır; düşünceleriniz cihazınızdan hiç çıkmaz
+
+Daha yazmayı bitirmeden başlık, klasör ya da bir karar isteyen not uygulamaları yüzünden aklıma gelenleri sık sık unutuyordum. Ben sadece yazıp sonra çıkabileceğim bir yer istedim.
+
+Mars — Minimalist And Really Simple. Tek bir fikri temel alan, küçük ve sade araçlardan oluşan, zamanla büyüyen bir aile: bir sorunu iyi çözmek ve dikkatinizi çekmek için uğraşmamak. Reklam yok, izleme yok, sizi uygulamaya bağlamak için tasarlanmış hiçbir şey yok. Tek başıma, araçların sizin için çalışması ve size karşı olmaması gerektiğine inanarak yapıyorum.

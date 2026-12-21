@@ -1,0 +1,12 @@
+Mars är en app för snabba anteckningar. Här kan du skriva ner tankar innan de försvinner. Öppna appen, så är markören redan på plats. Inget annat syns på skärmen, och tangentbordet visas först när du trycker i textfältet. Stäng appen, så finns tanken kvar när du kommer tillbaka. Inga titlar, inga mappar, ingen spara-knapp.
+
+- Appen öppnas direkt på en tom sida, så att du kan börja skriva
+- Tryck på plustecknet för att spara en tanke och börja på en ny
+- Svep uppåt för att se allt du skrivit, nedåt för fästa tankar och längre ned för Inställningar
+- Tryck länge på en tanke för att markera den. Sedan kan du fästa, kopiera eller ta bort den
+- Svep åt vänster på en tanke för att ta bort den (den hamnar i papperskorgen och försvinner inte för gott), åt höger för att kopiera den. Du kan också söka för att hitta det du skrivit
+- Fungerar offline och är privat – dina tankar lämnar aldrig enheten
+
+Jag tappade ofta bort tankar eftersom varje anteckningsapp ville ha en titel, en mapp och en massa beslut innan jag ens hunnit skriva klart. Jag ville bara ha ett ställe där jag kunde skriva och sedan gå vidare.
+
+Mars — Minimalist And Really Simple. En växande samling små, lugna verktyg byggda kring en idé: att lösa ett problem bra utan att pocka på din uppmärksamhet. Inga annonser, ingen spårning och inget som är gjort för att få dig att fastna. Jag har gjort den själv, för att jag tror på verktyg som hjälper dig, inte stjälper dig.

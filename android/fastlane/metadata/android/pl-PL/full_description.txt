@@ -1,0 +1,12 @@
+Mars to aplikacja do szybkiego zapisywania myśli. Otwórz ją — kursor już czeka. Poza nim na ekranie nic nie ma, a klawiatura pojawia się dopiero po dotknięciu ekranu. Zamknij aplikację — po powrocie wszystko nadal tam będzie. Bez tytułów, folderów ani przycisku zapisu.
+
+- Aplikacja od razu otwiera pustą stronę, gotową na twoje myśli
+- Stuknij ikonę plusa, żeby zapisać myśl i zacząć nową
+- Przesuń palcem w górę, żeby zobaczyć wszystkie zapisane myśli, w dół — przypięte, a jeszcze niżej — Ustawienia
+- Przytrzymaj myśl, żeby ją zaznaczyć, a potem przypnij, skopiuj lub usuń
+- Przesuń myśl w lewo, żeby ją usunąć (trafi do kosza, a nie zostanie usunięta na stałe), albo w prawo, żeby ją skopiować. Możesz też wyszukiwać myśli
+- Działa offline i jest prywatna — twoje myśli nigdy nie opuszczają urządzenia
+
+Ciągle gubiłem myśli, bo każda aplikacja do notatek chciała ode mnie tytułu, folderu albo podjęcia decyzji, zanim zdążyłem skończyć pisać. Chciałem po prostu móc coś zapisać i wrócić do tego, co robiłem.
+
+Mars — Minimalist And Really Simple. To coraz większa rodzina niewielkich, spokojnych narzędzi opartych na jednej zasadzie: dobrze rozwiązać jeden problem i nie zabiegać o twoją uwagę. Bez reklam, śledzenia ani funkcji, które mają przywiązać cię do aplikacji. Tworzę je sam, bo wierzę w narzędzia, które działają dla ciebie, a nie przeciwko tobie.

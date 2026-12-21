@@ -1,0 +1,12 @@
+Mars e o aplicație de notițe rapide, ca să-ți notezi gândurile înainte să-ți scape. Deschizi aplicația: cursorul e deja acolo, ecranul e gol, iar tastatura apare doar când atingi ecranul. Ieși din aplicație; când te întorci, gândul e tot acolo. Fără titluri, foldere sau buton de salvare.
+
+- Se deschide direct într-o pagină goală, numai bună de scris
+- Atinge + ca să salvezi un gând și să începi altul
+- Glisează în sus ca să vezi tot ce ai scris, în jos pentru gândurile fixate, apoi mai jos pentru Setări
+- Atinge lung un gând ca să-l selectezi, apoi fixează-l, copiază-l sau șterge-l
+- Glisează un gând spre stânga ca să-l ștergi (ajunge în Coș, dar nu se șterge definitiv), spre dreapta ca să-l copiezi sau caută ce ai scris
+- Funcționează offline și în privat: gândurile tale nu părăsesc niciodată dispozitivul
+
+Tot îmi pierdeam gândurile: fiecare aplicație de notițe îmi cerea să aleg un titlu, un folder și alte detalii înainte să termin de scris. Eu voiam doar un loc unde să scriu și apoi să-mi văd de treabă.
+
+Mars — Minimalist And Really Simple. O colecție tot mai mare de aplicații mici și discrete, pornite de la aceeași idee: să rezolve bine o singură problemă și să nu-ți acapareze atenția. Fără reclame, fără urmărire și fără nimic care să te țină în aplicație. Făcute de o singură persoană, din convingere — aplicații care îți sunt de folos, nu-ți stau în cale.

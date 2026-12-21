@@ -1,0 +1,12 @@
+Um lugar para anotar pensamentos antes que desapareçam. Ao abrir o app, o cursor já está na tela. Não há mais nada ali, e o teclado só aparece quando você toca para escrever. Você fecha o app e, quando volta, está tudo ali. Sem títulos, sem pastas, sem botão de salvar.
+
+- Abre direto em uma página em branco, pronta para quando você quiser escrever
+- Toque em + para guardar um pensamento e começar outro
+- Deslize para cima para ver tudo o que escreveu, para baixo para ver os pensamentos fixados e mais para baixo para acessar Configurações
+- Toque e mantenha pressionado um pensamento para selecioná-lo; depois, fixe, copie ou exclua
+- Deslize um pensamento para a esquerda para excluí-lo (ele vai para a Lixeira, mas não desaparece de vez), para a direita para copiá-lo, ou use a busca para encontrar o que procura
+- Funciona offline e mantém seus pensamentos privados: eles nunca saem do dispositivo
+
+Eu vivia perdendo pensamentos porque todo app de notas queria um título, uma pasta, uma decisão antes mesmo de eu terminar de digitar. Eu só queria um lugar para escrever e pronto.
+
+Mars — Minimalist And Really Simple. Uma coleção de ferramentas simples e tranquilas, que cresce em torno de uma ideia: resolver bem um problema sem disputar sua atenção. Sem anúncios, sem rastreamento, nada feito para prender você. Criado por uma pessoa, por acreditar nisso — ferramentas que ajudam você, sem atrapalhar.
