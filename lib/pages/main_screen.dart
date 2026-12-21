@@ -930,13 +930,18 @@ class _MainScreenState extends State<MainScreen>
                       context.l10n.pinnedLabel,
                       style: TEXT_STYLE_PANEL_LABEL,
                     ),
-                    const Spacer(),
-                    AnimatedOpacity(
-                      opacity: _settingsHintVisible ? 1 : 0,
-                      duration: const Duration(milliseconds: 600),
-                      child: Text(
-                        context.l10n.keepPullingHint,
-                        style: TEXT_STYLE_EMPTY.copyWith(fontSize: 12),
+                    const SizedBox(width: 16),
+                    // Expanded + end alignment: right-aligned like a Spacer,
+                    // but a long translation wraps instead of overflowing.
+                    Expanded(
+                      child: AnimatedOpacity(
+                        opacity: _settingsHintVisible ? 1 : 0,
+                        duration: const Duration(milliseconds: 600),
+                        child: Text(
+                          context.l10n.keepPullingHint,
+                          textAlign: TextAlign.end,
+                          style: TEXT_STYLE_EMPTY.copyWith(fontSize: 12),
+                        ),
                       ),
                     ),
                   ],
