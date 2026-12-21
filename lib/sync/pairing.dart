@@ -5,7 +5,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// mars_thoughts is the first device: English, it generates the key.
 /// Mars Hub's Sync page shows the same screen with the same texts.
 const thoughtsSyncStrings = SyncStrings.english(
-  unpairBody: 'Removes the relay pairing and the encryption key from this '
+  unpairBody:
+      'Removes the relay pairing and the encryption key from this '
       'device. Thoughts stay where they are, here and on the relay.',
   lastSynced: _lastSynced,
 );

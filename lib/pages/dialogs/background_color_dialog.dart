@@ -1,3 +1,4 @@
+import 'package:mars_thoughts/l10n/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_colorpicker/flutter_colorpicker.dart';
 import 'package:mars_thoughts/services/service_locator.dart';
@@ -81,7 +82,7 @@ class _BackgroundColorDialogState extends State<BackgroundColorDialog> {
       },
       child: AlertDialog(
         backgroundColor: _selectedColor,
-        title: const Text('Background color'),
+        title: Text(context.l10n.backgroundColorTitle),
         content: SingleChildScrollView(
           child: Column(
             mainAxisSize: MainAxisSize.min,
@@ -159,7 +160,7 @@ class _BackgroundColorDialogState extends State<BackgroundColorDialog> {
                       _apply(null);
                       Navigator.of(context).pop();
                     },
-                    child: const Text('Reset'),
+                    child: Text(context.l10n.backgroundColorReset),
                   ),
                   TextButton(
                     style: getDialogButtonStyle(widget.isDark),
@@ -167,7 +168,7 @@ class _BackgroundColorDialogState extends State<BackgroundColorDialog> {
                       _confirmed = true;
                       Navigator.of(context).pop();
                     },
-                    child: const Text('Done'),
+                    child: Text(context.l10n.backgroundColorDone),
                   ),
                 ],
               ),

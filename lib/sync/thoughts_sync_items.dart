@@ -19,24 +19,24 @@ class ThoughtsSyncItems extends ModuleItems {
   ThoughtsSyncItems({
     required ThoughtsManager manager,
     required String deviceId,
-  })  : _manager = manager,
-        _deviceId = deviceId;
+  }) : _manager = manager,
+       _deviceId = deviceId;
 
   @override
   String get moduleId => _moduleId;
 
   @override
   Future<List<SyncItem>> itemsSince(DateTime? since) async => [
-        for (final thought in _manager.thoughtsNotifier.value)
-          if (since == null || !thought.changedAt.isBefore(since))
-            SyncItem(
-              itemId: thought.id,
-              moduleId: _moduleId,
-              deviceId: _deviceId,
-              updatedAt: thought.changedAt,
-              payload: thought.toJson(),
-            ),
-      ];
+    for (final thought in _manager.thoughtsNotifier.value)
+      if (since == null || !thought.changedAt.isBefore(since))
+        SyncItem(
+          itemId: thought.id,
+          moduleId: _moduleId,
+          deviceId: _deviceId,
+          updatedAt: thought.changedAt,
+          payload: thought.toJson(),
+        ),
+  ];
 
   @override
   Future<void> apply(List<SyncItem> items) async {

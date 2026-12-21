@@ -1,0 +1,173 @@
+{
+  "@@locale": "en",
+  "writeHint": "What's on your mind?",
+  "@writeHint": {
+    "description": "Gray placeholder in the big empty writing field the app opens to. Friendly, casual, like a question a friend asks. Max ~30 chars."
+  },
+  "tutorialText": "Welcome to Mars Thoughts.\n\nJust start typing — there's no save button, this is already saved.\n\nSwipe up for all your thoughts, swipe down for pinned ones — keep pulling down past Pinned to reach Settings.\n\nOn a thought: swipe left to delete, swipe right to copy. Long-press to select — then pin, copy, or delete from the bar. Tap to open it and edit right there.\n\nTap + when you're ready to file this away and start fresh.",
+  "@tutorialText": {
+    "description": "The first thought on a fresh install: an editable note that explains the app, shown in the writing field. Keep the paragraph breaks (\\n\\n). 'Mars Thoughts' is the app name, keep it. 'Pinned' and 'Settings' refer to the panel and page of those names: use the same words as for those. '+' is the button that stores the current thought and starts a new one. Casual, warm, second person."
+  },
+  "pinnedLabel": "PINNED",
+  "@pinnedLabel": {
+    "description": "Small uppercase label at the top of the panel with pinned thoughts. Uppercase if your script has case. Max ~14 chars."
+  },
+  "keepPullingHint": "Keep pulling for settings",
+  "@keepPullingHint": {
+    "description": "Small gray hint shown while the user drags down past the pinned panel: keep dragging to open Settings. Max ~32 chars."
+  },
+  "noPinnedThoughts": "No pinned thoughts",
+  "@noPinnedThoughts": {
+    "description": "Empty pinned panel. Max ~28 chars."
+  },
+  "searchHint": "Search thoughts…",
+  "@searchHint": {
+    "description": "Gray placeholder of the search field above the list of all thoughts. Max ~24 chars."
+  },
+  "noThoughtsYet": "No thoughts yet",
+  "@noThoughtsYet": {
+    "description": "The list of all thoughts is empty. Max ~28 chars."
+  },
+  "nothingFound": "Nothing found",
+  "@nothingFound": {
+    "description": "The search found no thought. Max ~28 chars."
+  },
+  "selectionCancel": "Cancel",
+  "@selectionCancel": {
+    "description": "Bottom action bar while thoughts are selected: leave selection mode. Max ~10 chars."
+  },
+  "selectionPin": "Pin",
+  "@selectionPin": {
+    "description": "Bottom action bar: pin (or unpin) the selected thoughts. Same word as in the tutorial. Max ~10 chars."
+  },
+  "selectionCopy": "Copy",
+  "@selectionCopy": {
+    "description": "Bottom action bar: copy the selected thoughts to the clipboard. Max ~10 chars."
+  },
+  "selectionDelete": "Delete",
+  "@selectionDelete": {
+    "description": "Bottom action bar: move the selected thoughts to the trash. Max ~10 chars."
+  },
+  "timeNow": "now",
+  "@timeNow": {
+    "description": "Tiny gray time next to a thought, edited less than a minute ago. Lowercase. Max ~5 chars."
+  },
+  "timeMinutes": "{n}m",
+  "@timeMinutes": {
+    "description": "Tiny gray time next to a thought: {n} minutes ago, as short as possible (like '5m'). No 'ago' unless your language needs it. Max ~5 chars.",
+    "placeholders": {
+      "n": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "timeHours": "{n}h",
+  "@timeHours": {
+    "description": "Tiny gray time next to a thought: {n} hours ago, as short as possible (like '3h'). Max ~5 chars.",
+    "placeholders": {
+      "n": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "timeDays": "{n}d",
+  "@timeDays": {
+    "description": "Tiny gray time next to a thought: {n} days ago, as short as possible (like '2d'). Max ~5 chars.",
+    "placeholders": {
+      "n": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "Large title of the settings page; same word the tutorial and the pull-down hint use. Max ~16 chars."
+  },
+  "settingsAppearance": "Appearance",
+  "@settingsAppearance": {
+    "description": "Settings row; tapping switches between dark and light theme. Max ~22 chars."
+  },
+  "themeDark": "Dark",
+  "@themeDark": {
+    "description": "Value next to 'Appearance'. Max ~8 chars."
+  },
+  "themeLight": "Light",
+  "@themeLight": {
+    "description": "Value next to 'Appearance'. Max ~8 chars."
+  },
+  "settingsBackgroundColor": "Background color",
+  "@settingsBackgroundColor": {
+    "description": "Settings row (dark theme only) that opens a color picker for the background. Max ~22 chars."
+  },
+  "settingsAnimations": "Animations",
+  "@settingsAnimations": {
+    "description": "Settings row: whether panels follow the finger while dragging. Max ~22 chars."
+  },
+  "toggleOn": "On",
+  "@toggleOn": {
+    "description": "Value next to 'Animations'. Max ~6 chars."
+  },
+  "toggleOff": "Off",
+  "@toggleOff": {
+    "description": "Value next to 'Animations'. Max ~6 chars."
+  },
+  "settingsTrash": "Trash",
+  "@settingsTrash": {
+    "description": "Settings row that opens deleted thoughts. Same word as the trash page title. Max ~22 chars."
+  },
+  "settingsAbout": "About",
+  "@settingsAbout": {
+    "description": "Settings row that opens the About page. Max ~22 chars."
+  },
+  "trashTitle": "Trash",
+  "@trashTitle": {
+    "description": "Large title of the page with deleted thoughts. Max ~16 chars."
+  },
+  "trashEmptyAction": "Empty",
+  "@trashEmptyAction": {
+    "description": "Text button on the trash page: delete everything in the trash for good. A verb ('empty the trash'). Max ~10 chars."
+  },
+  "trashIsEmpty": "Trash is empty",
+  "@trashIsEmpty": {
+    "description": "Shown when the trash holds nothing. Max ~28 chars."
+  },
+  "backgroundColorTitle": "Background color",
+  "@backgroundColorTitle": {
+    "description": "Title of the color picker dialog. Same as the settings row. Max ~22 chars."
+  },
+  "backgroundColorReset": "Reset",
+  "@backgroundColorReset": {
+    "description": "Dialog button: back to the default background. Max ~10 chars."
+  },
+  "backgroundColorDone": "Done",
+  "@backgroundColorDone": {
+    "description": "Dialog button: close the picker. Max ~10 chars."
+  },
+  "aboutStory1": "I kept losing thoughts. Every notes app wanted a title, a folder, a place to file the thing before I'd even written it — and by then the thought was gone.",
+  "@aboutStory1": {
+    "description": "About page, the developer's personal story, first person, paragraph 1 of 3. Honest, plain, a little dry."
+  },
+  "aboutStory2": "So I built the opposite: an app that opens straight to writing. No setup, no deciding where anything goes. Somewhere for a thought to land before it slips away.",
+  "@aboutStory2": {
+    "description": "About page, paragraph 2 of 3."
+  },
+  "aboutStory3": "I built it because I wanted it myself, and I use it every day.",
+  "@aboutStory3": {
+    "description": "About page, paragraph 3 of 3."
+  },
+  "aboutMars": "Mars — Minimalist And Really Simple. A growing family of small, calm tools built around one idea: solve one problem well, and never fight for your attention. No ads, no tracking, nothing built to keep you hooked. Made by one person, out of conviction — tools that work for you, not on you.",
+  "@aboutMars": {
+    "description": "About page, the shared paragraph about the Mars app family. 'Mars — Minimalist And Really Simple' explains the brand acronym: keep that part in English exactly. Translate the rest. 'work for you, not on you' is a deliberate contrast: apps that serve you vs. apps that manipulate you."
+  },
+  "aboutMoreApps": "More Mars apps",
+  "@aboutMoreApps": {
+    "description": "About page link: opens the developer's page on Google Play. Max ~26 chars."
+  },
+  "aboutContact": "Get in touch",
+  "@aboutContact": {
+    "description": "About page link: opens an email to the developer. Max ~26 chars."
+  }
+}

@@ -1,3 +1,4 @@
+import 'package:mars_thoughts/l10n/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:mars_thoughts/domain/thought.dart';
 import 'package:mars_thoughts/logic/thoughts_manager.dart';
@@ -31,7 +32,7 @@ class TrashScreen extends StatelessWidget {
                     children: [
                       Expanded(
                         child: Text(
-                          'Trash',
+                          context.l10n.trashTitle,
                           style: TextStyle(
                             fontSize: 28,
                             fontWeight: FontWeight.w300,
@@ -43,8 +44,8 @@ class TrashScreen extends StatelessWidget {
                         GestureDetector(
                           behavior: HitTestBehavior.opaque,
                           onTap: manager.emptyTrash,
-                          child: const Text(
-                            'Empty',
+                          child: Text(
+                            context.l10n.trashEmptyAction,
                             style: TextStyle(
                               fontSize: 15,
                               fontWeight: FontWeight.w300,
@@ -58,12 +59,12 @@ class TrashScreen extends StatelessWidget {
                 const SizedBox(height: 24),
                 Expanded(
                   child: trash.isEmpty
-                      ? const Padding(
-                          padding: EdgeInsets.symmetric(horizontal: 32),
+                      ? Padding(
+                          padding: const EdgeInsets.symmetric(horizontal: 32),
                           child: Align(
                             alignment: Alignment.topLeft,
                             child: Text(
-                              'Trash is empty',
+                              context.l10n.trashIsEmpty,
                               style: TEXT_STYLE_EMPTY,
                             ),
                           ),
@@ -130,7 +131,10 @@ class _TrashRow extends StatelessWidget {
                 ),
                 const SizedBox(height: 4),
                 Text(
-                  formatThoughtTime(thought.deletedAt!),
+                  formatThoughtTime(
+                    thought.deletedAt!,
+                    words: thoughtTimeWords(context),
+                  ),
                   style: TEXT_STYLE_THOUGHT_TIME,
                 ),
               ],
