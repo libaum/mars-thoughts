@@ -1,3 +1,4 @@
+import 'package:mars_thoughts/l10n/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:mars_thoughts/pages/main_screen.dart';
@@ -30,6 +31,10 @@ class MarsThoughts extends StatelessWidget {
                 return MaterialApp(
                   debugShowCheckedModeBanner: false,
                   title: 'Mars Thoughts',
+                  localizationsDelegates:
+                      AppLocalizations.localizationsDelegates,
+                  supportedLocales: AppLocalizations.supportedLocales,
+                  localeResolutionCallback: resolveLocale,
                   theme: themeManager.lightTheme,
                   darkTheme: themeManager.darkTheme,
                   themeMode: themeMode,

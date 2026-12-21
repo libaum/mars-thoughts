@@ -30,7 +30,7 @@ class ThoughtsManager {
   late final ValueNotifier<List<Thought>> thoughtsNotifier;
 
   ThoughtsManager({void Function(Map<String, DateTime> stamps)? onPurged})
-      : _onPurged = onPurged {
+    : _onPurged = onPurged {
     final thoughts = _storage.getThoughts();
     _sortByUpdated(thoughts);
     thoughtsNotifier = ValueNotifier(thoughts);

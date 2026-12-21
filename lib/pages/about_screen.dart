@@ -1,3 +1,4 @@
+import 'package:mars_thoughts/l10n/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:mars_thoughts/theme/theme_constants.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -39,7 +40,7 @@ class AboutScreen extends StatelessWidget {
                 const SizedBox(height: 32),
                 // This app — personal "why" + the single idea.
                 Text(
-                  'I kept losing thoughts. Every notes app wanted a title, a folder, a place to file the thing before I\'d even written it — and by then the thought was gone.',
+                  context.l10n.aboutStory1,
                   style: TextStyle(
                     fontSize: 15,
                     fontWeight: FontWeight.w300,
@@ -49,7 +50,7 @@ class AboutScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 24),
                 Text(
-                  'So I built the opposite: an app that opens straight to writing. No setup, no deciding where anything goes. Somewhere for a thought to land before it slips away.',
+                  context.l10n.aboutStory2,
                   style: TextStyle(
                     fontSize: 15,
                     fontWeight: FontWeight.w300,
@@ -59,7 +60,7 @@ class AboutScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 24),
                 Text(
-                  'I built it because I wanted it myself, and I use it every day.',
+                  context.l10n.aboutStory3,
                   style: TextStyle(
                     fontSize: 15,
                     fontWeight: FontWeight.w300,
@@ -74,8 +75,8 @@ class AboutScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 32),
                 // About Mars — shared philosophy, identical across all apps.
-                const Text(
-                  'Mars — Minimalist And Really Simple. A growing family of small, calm tools built around one idea: solve one problem well, and never fight for your attention. No ads, no tracking, nothing built to keep you hooked. Made by one person, out of conviction — tools that work for you, not on you.',
+                Text(
+                  context.l10n.aboutMars,
                   style: TextStyle(
                     fontSize: 15,
                     fontWeight: FontWeight.w300,
@@ -85,11 +86,11 @@ class AboutScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 40),
                 _LinkRow(
-                  label: 'More Mars apps',
+                  label: context.l10n.aboutMoreApps,
                   onTap: () => _open(_MARS_DEV_PAGE),
                 ),
                 _LinkRow(
-                  label: 'Get in touch',
+                  label: context.l10n.aboutContact,
                   onTap: () => _open(
                     'mailto:$_SUPPORT_EMAIL?subject=Mars%20Thoughts%20feedback',
                   ),

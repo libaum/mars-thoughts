@@ -54,3 +54,6 @@ apk_archive/
 
 # Gradle build output under android/
 android/build/
+
+# Localization work files (translation pipeline, never committed)
+/l10n_work/

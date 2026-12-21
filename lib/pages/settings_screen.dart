@@ -1,3 +1,4 @@
+import 'package:mars_thoughts/l10n/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:mars_thoughts/data/local_storage_service.dart';
 import 'package:mars_thoughts/pages/about_screen.dart';
@@ -42,7 +43,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
           Padding(
             padding: const EdgeInsets.fromLTRB(40, 0, 50, 0),
             child: Text(
-              'Settings',
+              context.l10n.settingsTitle,
               style: TextStyle(
                 fontSize: 30,
                 fontWeight: FontWeight.w300,
@@ -56,8 +57,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
             builder: (context, _, _) {
               final isDark = Theme.of(context).brightness == Brightness.dark;
               return _NavRow(
-                label: 'Appearance',
-                trailing: isDark ? 'Dark' : 'Light',
+                label: context.l10n.settingsAppearance,
+                trailing: isDark
+                    ? context.l10n.themeDark
+                    : context.l10n.themeLight,
                 onTap: themeManager.toggleTheme,
               );
             },
@@ -67,7 +70,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             builder: (context, _, _) {
               final isDark = Theme.of(context).brightness == Brightness.dark;
               return _NavRow(
-                label: 'Background color',
+                label: context.l10n.settingsBackgroundColor,
                 onTap: () => showDialog(
                   context: context,
                   builder: (_) => BackgroundColorDialog(isDark: isDark),
@@ -76,34 +79,42 @@ class _SettingsScreenState extends State<SettingsScreen> {
             },
           ),
           _NavRow(
-            label: 'Animations',
-            trailing: _animationsEnabled ? 'On' : 'Off',
+            label: context.l10n.settingsAnimations,
+            trailing: _animationsEnabled
+                ? context.l10n.toggleOn
+                : context.l10n.toggleOff,
             onTap: () {
               setState(() => _animationsEnabled = !_animationsEnabled);
               _storage.setAnimationsEnabled(_animationsEnabled);
             },
           ),
           _NavRow(
-            label: 'Trash',
-            onTap: () =>
-                Navigator.push(context, instantRoute((_) => const TrashScreen())),
+            label: context.l10n.settingsTrash,
+            onTap: () => Navigator.push(
+              context,
+              instantRoute((_) => const TrashScreen()),
+            ),
           ),
           if (kSyncEnabled)
             _NavRow(
               label: 'Sync',
               onTap: () => Navigator.push(
                 context,
-                instantRoute((_) => SyncScreen(
-                      sync: getIt<SyncService>(),
-                      strings: thoughtsSyncStrings,
-                      firstDevice: true,
-                    )),
+                instantRoute(
+                  (_) => SyncScreen(
+                    sync: getIt<SyncService>(),
+                    strings: thoughtsSyncStrings,
+                    firstDevice: true,
+                  ),
+                ),
               ),
             ),
           _NavRow(
-            label: 'About',
-            onTap: () =>
-                Navigator.push(context, instantRoute((_) => const AboutScreen())),
+            label: context.l10n.settingsAbout,
+            onTap: () => Navigator.push(
+              context,
+              instantRoute((_) => const AboutScreen()),
+            ),
           ),
           // MainScreen's own SafeArea only insets the top; each panel carries
           // its own bottom inset, same as the thought lists.

@@ -31,8 +31,9 @@ Future<void> setupServiceLocator() async {
   getIt.registerSingleton<ThemeManager>(ThemeManager());
 
   // Personal flavor only — compiled out of the store flavor entirely.
-  final ledger =
-      kSyncEnabled ? thoughtsLedger(await SharedPreferences.getInstance()) : null;
+  final ledger = kSyncEnabled
+      ? thoughtsLedger(await SharedPreferences.getInstance())
+      : null;
   final manager = ThoughtsManager(onPurged: ledger?.recordPurged);
   getIt.registerSingleton<ThoughtsManager>(manager);
 
@@ -41,7 +42,8 @@ Future<void> setupServiceLocator() async {
       ledger: ledger!,
       // Where the installed app's secrets are — changing the options loses them.
       keys: SecureSyncKeyStore(const FlutterSecureStorage()),
-      items: (deviceId) => ThoughtsSyncItems(manager: manager, deviceId: deviceId),
+      items: (deviceId) =>
+          ThoughtsSyncItems(manager: manager, deviceId: deviceId),
       strings: thoughtsSyncStrings,
     );
     await sync.init();

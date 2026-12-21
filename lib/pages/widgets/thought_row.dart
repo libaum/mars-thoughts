@@ -1,4 +1,5 @@
 import 'package:flutter/gestures.dart';
+import 'package:mars_thoughts/l10n/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:mars_thoughts/domain/thought.dart';
@@ -114,7 +115,10 @@ class ThoughtRow extends StatelessWidget {
                     ),
                     const SizedBox(height: 4),
                     Text(
-                      formatThoughtTime(thought.updatedAt),
+                      formatThoughtTime(
+                        thought.updatedAt,
+                        words: thoughtTimeWords(context),
+                      ),
                       style: TEXT_STYLE_THOUGHT_TIME,
                     ),
                   ],

@@ -13,7 +13,7 @@ const COLOR_DELETE = Color(0xFFC9184A);
 /// Background color presets offered in Settings → Appearance, kept muted
 /// and calm rather than saturated — Mars stays quiet even with a tint.
 const List<Color> LIGHT_BACKGROUND_PRESETS = [
-//  Color(0xFFF3E4C8), // sand
+  //  Color(0xFFF3E4C8), // sand
   Color(0xffFEFAE0),
   Color(0xFFD9E8DA), // sage
   Color(0xFFD6E4F0), // powder blue
@@ -118,9 +118,7 @@ ButtonStyle getDialogButtonStyle(bool isDark, {bool muted = false}) {
     foregroundColor: WidgetStateProperty.all<Color>(
       muted ? color.withValues(alpha: 0.6) : color,
     ),
-    overlayColor: WidgetStateProperty.all<Color>(
-      color.withValues(alpha: 0.08),
-    ),
+    overlayColor: WidgetStateProperty.all<Color>(color.withValues(alpha: 0.08)),
     textStyle: WidgetStateProperty.all(TEXT_STYLE_DIALOG_BUTTON),
     shape: WidgetStateProperty.all(
       const RoundedRectangleBorder(
@@ -161,9 +159,7 @@ ThemeData buildLightTheme({Color background = COLOR_LIGHT_BACKGROUND}) =>
       ),
       textButtonTheme: TextButtonThemeData(
         style: ButtonStyle(
-          foregroundColor: WidgetStateProperty.all<Color>(
-            COLOR_LIGHT_PRIMARY,
-          ),
+          foregroundColor: WidgetStateProperty.all<Color>(COLOR_LIGHT_PRIMARY),
           overlayColor: WidgetStateProperty.all<Color>(Colors.transparent),
         ),
       ),

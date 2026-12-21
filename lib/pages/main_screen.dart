@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/gestures.dart';
+import 'package:mars_thoughts/l10n/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:mars_thoughts/data/local_storage_service.dart';
@@ -68,16 +69,6 @@ class _MainScreenState extends State<MainScreen>
     _navController.value = target;
   }
 
-  static const _tutorialText =
-      "Welcome to Mars Thoughts.\n\n"
-      "Just start typing — there's no save button, this is already saved.\n\n"
-      "Swipe up for all your thoughts, swipe down for pinned ones — keep "
-      "pulling down past Pinned to reach Settings.\n\n"
-      "On a thought: swipe left to delete, swipe right to copy. Long-press to "
-      "select — then pin, copy, or delete from the bar. Tap to open it and "
-      "edit right there.\n\n"
-      "Tap + when you're ready to file this away and start fresh.";
-
   String _query = '';
 
   /// Multi-select state, live only within Pinned/All (rows are the only thing
@@ -135,7 +126,7 @@ class _MainScreenState extends State<MainScreen>
       // seed the editor with a short tutorial instead of leaving it blank. It
       // behaves exactly like any other draft from here on — overwritten by
       // typing, filed away by `+`, or left as-is.
-      _editorController.text = _tutorialText;
+      _editorController.text = deviceL10n().tutorialText;
       _storage.setTutorialSeen();
     }
     _editorController.addListener(_scheduleDraftSave);
@@ -181,7 +172,9 @@ class _MainScreenState extends State<MainScreen>
     }
     _editingBaseline = stored;
     _editorController.text = stored;
-    _editorController.selection = TextSelection.collapsed(offset: stored.length);
+    _editorController.selection = TextSelection.collapsed(
+      offset: stored.length,
+    );
   }
 
   /// Writes the editor back to [id] only if it actually differs from what was
@@ -764,20 +757,23 @@ class _MainScreenState extends State<MainScreen>
               ),
               child: Row(
                 children: [
-                  _selectionAction('Cancel', _cancelSelection),
+                  _selectionAction(
+                    context.l10n.selectionCancel,
+                    _cancelSelection,
+                  ),
                   const Spacer(),
                   _selectionAction(
-                    'Pin',
+                    context.l10n.selectionPin,
                     _selectedIds.isEmpty ? null : _selectionPin,
                   ),
                   const SizedBox(width: 28),
                   _selectionAction(
-                    'Copy',
+                    context.l10n.selectionCopy,
                     _selectedIds.isEmpty ? null : _selectionCopy,
                   ),
                   const SizedBox(width: 28),
                   _selectionAction(
-                    'Delete',
+                    context.l10n.selectionDelete,
                     _selectedIds.isEmpty ? null : _selectionDelete,
                     color: COLOR_DELETE,
                   ),
@@ -826,10 +822,10 @@ class _MainScreenState extends State<MainScreen>
           textCapitalization: TextCapitalization.sentences,
           cursorWidth: 1.5,
           style: TEXT_STYLE_EDITOR,
-          decoration: const InputDecoration(
+          decoration: InputDecoration(
             isCollapsed: true,
             border: InputBorder.none,
-            hintText: "What's on your mind?",
+            hintText: context.l10n.writeHint,
             hintStyle: TEXT_STYLE_EMPTY,
           ),
         ),
@@ -930,14 +926,22 @@ class _MainScreenState extends State<MainScreen>
                 padding: const EdgeInsets.fromLTRB(32, 28, 32, 16),
                 child: Row(
                   children: [
-                    const Text('PINNED', style: TEXT_STYLE_PANEL_LABEL),
-                    const Spacer(),
-                    AnimatedOpacity(
-                      opacity: _settingsHintVisible ? 1 : 0,
-                      duration: const Duration(milliseconds: 600),
-                      child: Text(
-                        'Keep pulling for settings',
-                        style: TEXT_STYLE_EMPTY.copyWith(fontSize: 12),
+                    Text(
+                      context.l10n.pinnedLabel,
+                      style: TEXT_STYLE_PANEL_LABEL,
+                    ),
+                    const SizedBox(width: 16),
+                    // Expanded + end alignment: right-aligned like a Spacer,
+                    // but a long translation wraps instead of overflowing.
+                    Expanded(
+                      child: AnimatedOpacity(
+                        opacity: _settingsHintVisible ? 1 : 0,
+                        duration: const Duration(milliseconds: 600),
+                        child: Text(
+                          context.l10n.keepPullingHint,
+                          textAlign: TextAlign.end,
+                          style: TEXT_STYLE_EMPTY.copyWith(fontSize: 12),
+                        ),
                       ),
                     ),
                   ],
@@ -951,7 +955,7 @@ class _MainScreenState extends State<MainScreen>
                     controller: _pinnedScroll,
                     showPinIcon: false,
                     allowDelete: false,
-                    emptyMessage: 'No pinned thoughts',
+                    emptyMessage: context.l10n.noPinnedThoughts,
                   ),
                 ),
               ),
@@ -985,10 +989,10 @@ class _MainScreenState extends State<MainScreen>
                   controller: _searchController,
                   style: TEXT_STYLE_SEARCH_INPUT,
                   cursorWidth: 1.5,
-                  decoration: const InputDecoration(
+                  decoration: InputDecoration(
                     isCollapsed: true,
                     border: InputBorder.none,
-                    hintText: 'Search thoughts…',
+                    hintText: context.l10n.searchHint,
                     hintStyle: TEXT_STYLE_EMPTY,
                   ),
                 ),
@@ -1002,8 +1006,8 @@ class _MainScreenState extends State<MainScreen>
                     showPinIcon: true,
                     query: _query,
                     emptyMessage: thoughts.isEmpty
-                        ? 'No thoughts yet'
-                        : 'Nothing found',
+                        ? context.l10n.noThoughtsYet
+                        : context.l10n.nothingFound,
                   ),
                 ),
               ),

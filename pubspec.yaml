@@ -9,6 +9,8 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  flutter_localizations:
+    sdk: flutter
   shared_preferences: ^2.3.4
   get_it: ^9.0.0
   url_launcher: ^6.3.0
@@ -21,6 +23,7 @@ dependencies:
   mars_sync_flutter:
     path: ../mars_sync_flutter
   flutter_secure_storage: ^11.2.0
+  intl: ^0.20.2
 
 dev_dependencies:
   flutter_test:
@@ -51,6 +54,7 @@ flutter_native_splash:
     image_dark: assets/icon_fg.png
 
 flutter:
+  generate: true
   uses-material-design: true
 
   assets:
