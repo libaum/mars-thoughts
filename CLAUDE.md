@@ -5,32 +5,10 @@ thought out of your head and saved with the least possible friction.** Not
 notes, not a wiki. Opens straight into a blank editor; there is no save button
 anywhere.
 
-Shared Mars conventions: `../DESIGN.md`, `../PHILOSOPHY.md`. Reference app:
-`../mars_fx`. This file only adds what is specific to this app or not obvious
-from the code.
+Shared conventions and commands: `../CLAUDE.md`, `../DESIGN.md`. This file only
+adds what is specific to this app or not obvious from the code.
 
-## Commands
-
-```bash
-flutter run --flavor store   # a --flavor is mandatory (see Build Variants)
-flutter test
-flutter analyze
-./install_debug.sh           # store debug; FLAVOR=personal for the sync build
-./install_release.sh         # store release
-./install_personal.sh        # personal release
-# Store screenshots as goldens, offline → ../graphix/apps/thoughts/screenshots/
-flutter test --update-goldens store_screenshots/
-```
-
-Store screenshots (`store_screenshots/`, not part of `flutter test`): the real
-app with the `ShowcaseDataSource` thoughts, on the phone from
-`../graphix/tools/store_phone.dart`. Then re-render the deck with
-`/usr/bin/python3 ../graphix/tools/make_slides_v2.py ../graphix/apps/thoughts/store.yaml`.
-
-Release, from `android/`: `bundle exec fastlane alpha | production | metadata`
-(`*_upload` variants push an already-built AAB). Needs
-`android/fastlane/pc-api.json` and `android/key.properties` — git-ignored,
-never commit them. Store copy: `android/fastlane/metadata/android/`.
+Store screenshots run the real app with the `ShowcaseDataSource` thoughts.
 
 ## Build Variants
 
@@ -43,8 +21,7 @@ Flavors `store` / `personal` × debug / release; all four install side by side.
 | personalRelease | `….marsthoughts.personal` | yes |
 | personalDebug | `….marsthoughts.personal.debug` | yes |
 
-Only `store` ever goes to the Play Store. The applicationId is fixed (also in
-`android/fastlane/Appfile`); changing it makes a new app identity, so ask first.
+Only `store` ever goes to the Play Store.
 
 ## Hard rules
 
@@ -56,9 +33,9 @@ Only `store` ever goes to the Play Store. The applicationId is fixed (also in
   imported by `../mars_hub` (Linux, no flavor). They must not read
   `kSyncEnabled` or use Android-only plugins — `test/desktop_boundary_test.dart`
   enforces it. Gate only in `services/`, `pages/`, `main.dart`.
-- **Showcase data** (`ShowcaseDataSource`) overwrites stored thoughts in every
-  store *debug* build (for Play Store screenshots). It must never run in the
-  personal flavor — the fake thoughts would sync to the relay.
+- **Showcase data** (`ShowcaseDataSource`) replaces the stored thoughts once, on
+  the first start of a store *debug* install. It must never run in the personal
+  flavor — the fake thoughts would sync to the relay.
 - **Local storage is the source of truth**; the relay only holds an encrypted
   copy. Sync keys live in `flutter_secure_storage`, never SharedPreferences.
 - Sync never throws into the UI flow; errors land in `SyncStatus`.

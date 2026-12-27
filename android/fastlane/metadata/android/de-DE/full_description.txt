@@ -1,11 +1,13 @@
-Ein Ort, an dem Gedanken landen können, bevor sie verschwinden. Du öffnest die App, der Cursor ist schon da, sonst ist nichts auf dem Bildschirm, die Tastatur bleibt still, bis du reintippst. Du gehst, und es ist noch da, wenn du zurückkommst. Keine Titel, keine Ordner, kein Speichern-Knopf.
+Ein Ort, an dem Gedanken landen, bevor sie verschwinden. Du öffnest die App und bist auf einer leeren Seite. Antippen, schreiben, weglegen. Gespeichert ist es schon.
 
-- Öffnet sich direkt zu einer leeren Seite, bereit, wann immer du es bist
-- Tippe auf Plus, um einen Gedanken abzulegen und einen neuen zu beginnen
-- Wische nach oben für alles, was du geschrieben hast, nach unten für Gepinntes, weiter unten für die Einstellungen
-- Halte einen Gedanken gedrückt, um ihn auszuwählen, dann pinnen, kopieren oder löschen
-- Wische einen Gedanken nach links zum Löschen (er landet im Papierkorb, nicht endgültig weg), nach rechts zum Kopieren, oder suche, um alles wiederzufinden
-- Offline und privat, deine Gedanken verlassen nie das Gerät
+Keine Titel. Keine Ordner. Kein Speichern-Knopf.
+
+- Tippe auf das Plus, um einen Gedanken abzulegen und den nächsten zu beginnen.
+- Wische nach oben für alles, was du geschrieben hast, mit einer Suche, die es wiederfindet.
+- Wische nach unten für die Gedanken, die du angepinnt hast.
+- Wische einen Gedanken nach links zum Löschen, nach rechts zum Kopieren. Gelöschtes wartet im Papierkorb.
+- Dunkel, hell oder eine eigene Hintergrundfarbe.
+- Keine Werbung, kein Konto. Funktioniert offline, und deine Gedanken verlassen nie das Gerät.
 
 Ich habe ständig Gedanken verloren, weil jede Notiz-App erst einen Titel, einen Ordner, eine Entscheidung wollte, bevor ich überhaupt fertig getippt hatte. Ich wollte einfach nur einen Ort zum Schreiben, den ich danach wieder verlassen kann.
 

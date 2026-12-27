@@ -301,6 +301,8 @@ class _RowSwipeDragRecognizer extends HorizontalDragGestureRecognizer {
     if (event is PointerMoveEvent && _origin != null) {
       final delta = event.position - _origin!;
       if (delta.dx.abs() > _slop || delta.dy.abs() > _slop) {
+        // Decided once per touch: a drift after accepting must not end the drag.
+        _origin = null;
         if (delta.dx.abs() > delta.dy.abs() * 1.5) {
           resolve(GestureDisposition.accepted);
         } else {

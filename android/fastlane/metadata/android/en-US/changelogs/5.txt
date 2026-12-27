@@ -1,0 +1,5 @@
+- A new draft can no longer overwrite an older thought
+- Deleting the thought you are editing clears the editor
+- If saved thoughts cannot be read, a copy is kept
+- Times in the lists are up to date when you come back
+- Updated dependencies

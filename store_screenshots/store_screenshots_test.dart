@@ -95,6 +95,15 @@ void main() {
     await tester.pumpAndSettle();
   });
 
+  testWidgets('pinned_dark', (tester) async {
+    await launch(tester);
+    await tester.drag(find.text(_hint), const Offset(0, 400));
+    // Until the hint "Keep pulling for settings" has gone.
+    await tester.pump(const Duration(seconds: 5));
+    await tester.pumpAndSettle();
+    await shoot('pinned_dark');
+  });
+
   for (final MapEntry(key: name, value: color) in _light.entries) {
     testWidgets(name, (tester) async {
       await launch(tester, dark: false, background: color);

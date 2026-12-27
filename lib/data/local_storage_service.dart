@@ -7,6 +7,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// prefs, through its own SyncLedger (see lib/sync/pairing.dart).
 class LocalStorageService {
   static const _keyThoughts = 'thoughts';
+  static const _keyThoughtsUnreadable = 'thoughts_unreadable';
   static const _keyThemeIsDark = 'theme_is_dark';
   static const _keySettingsHintSeen = 'settings_hint_seen';
   static const _keyDraftText = 'draft_text';
@@ -36,6 +37,11 @@ class LocalStorageService {
           .map((e) => Thought.fromJson(e as Map<String, dynamic>))
           .toList();
     } catch (_) {
+      // The app starts empty then, and the next thought would overwrite the
+      // only copy. Set it aside; the first one is the one worth keeping.
+      if (!_prefs.containsKey(_keyThoughtsUnreadable)) {
+        _prefs.setString(_keyThoughtsUnreadable, json);
+      }
       return [];
     }
   }

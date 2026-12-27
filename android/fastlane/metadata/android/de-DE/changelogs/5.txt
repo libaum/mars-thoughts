@@ -1,0 +1,5 @@
+- Ein neuer Entwurf kann keinen älteren Gedanken mehr überschreiben
+- Löschst du den Gedanken, den du gerade bearbeitest, wird der Editor geleert
+- Lassen sich gespeicherte Gedanken nicht lesen, bleibt eine Kopie erhalten
+- Zeitangaben in den Listen sind aktuell, wenn du zurückkommst
+- Aktualisierte Abhängigkeiten

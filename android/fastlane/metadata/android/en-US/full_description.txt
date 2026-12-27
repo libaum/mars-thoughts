@@ -1,12 +1,14 @@
-A place for thoughts to land before they disappear. Open the app and the cursor is already there, nothing else on screen, keyboard silent until you tap in. Leave, and it's still there when you come back. No titles, no folders, no save button.
+A place for thoughts to land before they disappear. Open the app and you are on a blank page. Tap, type, leave. It is already saved.
 
-- Opens straight into a blank page, ready whenever you are
-- Tap the plus to file a thought away and start a new one
-- Swipe up for everything you've written, down for pinned, further down for settings
-- Hold a thought to select it, then pin, copy, or delete
-- Swipe a thought left to delete (it goes to trash, not gone for good), right to copy, or search to find anything
-- Offline and private, your thoughts never leave the device
+No titles. No folders. No save button.
 
-I kept losing thoughts because every notes app wanted a title, a folder, a decision before I'd even finished typing. I just wanted somewhere to write and walk away.
+- Tap the plus to file a thought away and start the next one.
+- Swipe up for everything you have written, with a search that finds any of it.
+- Swipe down for the thoughts you pinned.
+- Swipe a thought left to delete it, right to copy it. Deleted thoughts wait in the trash.
+- Dark, light, or a background color of your own.
+- No ads, no account. Works offline, and your thoughts never leave the device.
+
+I kept losing thoughts because every notes app wanted a title, a folder, a decision before I had even finished typing. I just wanted somewhere to write and walk away.
 
 Mars — Minimalist And Really Simple. A growing family of small, calm tools built around one idea: solve one problem well, and never fight for your attention. No ads, no tracking, nothing built to keep you hooked. Made by one person, out of conviction — tools that work for you, not on you.

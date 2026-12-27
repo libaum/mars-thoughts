@@ -116,9 +116,13 @@ class _MainScreenState extends State<MainScreen>
       upperBound: _slotAll,
       value: _slotWrite,
     )..addListener(_onNavChanged);
-    _editingId = _storage.getDraftEditingId();
-    _editingBaseline = _storedTextFor(_editingId);
     final draft = _storage.getDraftText();
+    // Only pick the edit up again if there is one: a blank editor tied to an
+    // old thought would overwrite it, a draft tied to a missing one would
+    // have nowhere to go.
+    final draftId = draft.isEmpty ? null : _storage.getDraftEditingId();
+    _editingBaseline = _storedTextFor(draftId);
+    _editingId = _editingBaseline == null ? null : draftId;
     if (draft.isNotEmpty) {
       _editorController.text = draft;
     } else if (_manager.active.isEmpty && !_storage.getTutorialSeen()) {
@@ -143,10 +147,11 @@ class _MainScreenState extends State<MainScreen>
     }
   }
 
+  /// The text of the live thought [id]; null if it is trashed or gone.
   String? _storedTextFor(String? id) {
     if (id == null) return null;
     for (final t in _manager.thoughtsNotifier.value) {
-      if (t.id == id) return t.text;
+      if (t.id == id && !t.isDeleted) return t.text;
     }
     return null;
   }
@@ -162,12 +167,7 @@ class _MainScreenState extends State<MainScreen>
     if (stored == _editingBaseline) return;
     if (_editorController.text != _editingBaseline) return;
     if (stored == null) {
-      setState(() {
-        _editingId = null;
-        _editingBaseline = null;
-      });
-      _editorController.clear();
-      _storage.clearDraft();
+      _blankEditor();
       return;
     }
     _editingBaseline = stored;
@@ -175,6 +175,24 @@ class _MainScreenState extends State<MainScreen>
     _editorController.selection = TextSelection.collapsed(
       offset: stored.length,
     );
+  }
+
+  void _blankEditor() {
+    setState(() {
+      _editingId = null;
+      _editingBaseline = null;
+    });
+    _editorController.clear();
+    _draftSaveTimer?.cancel();
+    _storage.clearDraft();
+  }
+
+  /// Trashes [ids] from a list. If the thought open in the editor is among
+  /// them, the editor lets go of it — anything typed there afterwards would
+  /// otherwise land in the trash along with it.
+  void _delete(Set<String> ids) {
+    _manager.deleteMany(ids);
+    if (ids.contains(_editingId)) _blankEditor();
   }
 
   /// Writes the editor back to [id] only if it actually differs from what was
@@ -210,6 +228,8 @@ class _MainScreenState extends State<MainScreen>
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.paused) _fileDraftOnBackground();
+    // The lists say "5m" or "3h": after hours in the background that is stale.
+    if (state == AppLifecycleState.resumed) setState(() {});
     // Personal flavor: sync on the way out (after the draft is filed, so it
     // travels too) and on the way back in. Both are best-effort — the OS may
     // kill a backgrounded process mid-request, and the next resume repeats
@@ -336,7 +356,7 @@ class _MainScreenState extends State<MainScreen>
   }
 
   void _selectionDelete() {
-    _manager.deleteMany(_selectedIds);
+    _delete(_selectedIds);
     _cancelSelection();
   }
 
@@ -1054,7 +1074,7 @@ class _MainScreenState extends State<MainScreen>
           onLongPress: _selectionModeOn
               ? () => _toggleSelected(thought.id)
               : () => _enterSelection(thought.id),
-          onDelete: allowDelete ? () => _manager.delete(thought.id) : null,
+          onDelete: allowDelete ? () => _delete({thought.id}) : null,
         );
       },
     );
